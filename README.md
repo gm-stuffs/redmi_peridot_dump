@@ -1,0 +1,20 @@
+## missi-user 17 CP2A.260605.016 17OS4.0.261130.220033676.QCPECN.S release-keys
+- Manufacturer: xiaomi
+- Platform: pineapple
+- Codename: peridot
+- Brand: Redmi
+- Flavor: missi-user
+- Release Version: 17
+- Kernel Version: 6.1.157
+- Id: CP2A.260605.016
+- Incremental: 17OS4.0.261130.220033676.QCPECN.S
+- Tags: release-keys
+- CPU Abilist: arm64-v8a
+- A/B Device: true
+- Treble Device: true
+- Locale: zh-CN
+- Screen Density: undefined
+- Fingerprint: Redmi/peridot/peridot:14/UKQ1.240624.001/OS4.0.3.0.XNPCN:user/release-keys
+- OTA version: 
+- Branch: missi-user-17-CP2A.260605.016-17OS4.0.261130.220033676.QCPECN.S-release-keys
+- Repo: redmi_peridot_dump
