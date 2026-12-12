@@ -1,0 +1,84 @@
+{
+  "localId": "b97a079f-b43c-4e85-91c2-76cea59b08ef",
+  "onlineId": null,
+  "assemblyId": null,
+  "productId": null,
+  "hash": "3884f4578de3fdd471ca1a413a167f076fdafd7b",
+  "platform": 17,
+  "size": 12363519,
+  "updatedTime": 0,
+  "version": "4.1",
+  "authors": {
+    "zh_HK": "小米主題",
+    "zh_TW": "小米主題",
+    "bo_CN": "ཞའོ་མཱི་གཙོ་དོན།",
+    "en_US": "Xiaomi Themes",
+    "ug_CN": "شياۋمى ئۇسلۇبى",
+    "zh_CN": "小米主题",
+    "fallback": "小米主题"
+  },
+  "designers": {
+    "zh_HK": "小米主題",
+    "zh_TW": "小米主題",
+    "bo_CN": "ཞའོ་མཱི་གཙོ་དོན།",
+    "en_US": "Xiaomi Themes",
+    "ug_CN": "شياۋمى ئۇسلۇبى",
+    "zh_CN": "小米主题",
+    "fallback": "小米主题"
+  },
+  "titles": {
+    "zh_HK": "Redmi Turbo 3 哈利·波特版主題",
+    "zh_TW": "Redmi Turbo 3 哈利·波特版主題",
+    "bo_CN": "Redmi Turbo 3 ཧའོ་ལི·པའོ་ཏྲའི་གཙོ་དོན།",
+    "en_US": "Redmi Turbo 3 – Harry Potter",
+    "ug_CN": "Redmi Turbo 3 خاررىي پوتتېر نەشرى ئۇسلۇبى",
+    "zh_CN": "Redmi Turbo 3 哈利·波特版主题",
+    "fallback": "Redmi Turbo 3 哈利·波特版主题"
+  },
+  "descriptions": {
+    "zh_HK": "為你呈現情懷滿滿的哈利·波特專屬訂製主題，深度融合電影中的原版魔法元素，魂器主題開機及充電動畫，充滿魔法復古細節的訂製圖示，更支援自由切換四大學院主題桌布，還有驚喜訂製小工具等您體驗！",
+    "zh_TW": "為你呈現情懷滿滿的哈利·波特專屬訂製主題，深度融合電影中的原版魔法元素，魂器主題開機及充電動畫，充滿魔法復古細節的訂製圖示，更支援自由切換四大學院主題桌布，還有驚喜訂製小工具等您體驗！",
+    "bo_CN": "ཁྱེད་ལ་བརྩེ་སེམས་ཀྱི་འཕྱུག་པའི་ཧའོ་ལི·པའོ་ཏྲའི་གཙོ་དོན་སྒྲིག་བཟོ་བྱ་ཆེད། གློག་བརྙན་ཁྲོད་ཀྱི་སྒྱུར་འཕྲུལ་གྲུབ་ཆ་དག་དང་མཐུན་སྦྱོར་ཟབ་མོར་བྱས་ཏེ། ཁ་པར་ཁ་ཕྱེ་བའི་རྣམ་ཤེས་འཕྲུལ་ཆས་ཀྱི་གཙོ་དོན་དང་། གློག་གསོག་འགུལ་རིས་བཅས་ལ་གནའ་རབས་སྒྱུ་འཕྲུལ་གྱི་ཞིབ་ཆ་ཐོན་པའི་རིས་རྟགས་བཀོད་ཡོད་ལ། སློབ་གླིང་བཞི་པོའི་གཙོ་དོན་སོ་སོར་རང་དགར་བརྗེ་སྤོར་ཆོག་ཅིང་། ཆེད་དུ་མངག་བཟོ་ཆོག་པའི་ལྷུ་ཆས་ཆུང་ངུ་སོགས་ཀྱིས་ཁྱེད་ལ་སྒུག་ནས་ཡོད།",
+    "en_US": "Return to Hogwarts with this Harry Potter theme! Magical elements from the movies are integrated throughout, from Horcrux-themed charging and boot animations to customized icons. Show your house allegiance with four different wallpapers, and don't miss out on the customized widgets.",
+    "ug_CN": "سىز ئۈچۈن ھېسسىياتى تولۇپ تاشقان خاررىي پوتتېر مەخسۇس بۇيرۇتقان باش تېمىنى نامايان قىلىپ، كىنودىكى ئەسلى نۇسخىدىكى سېھىرگەرلىك ئېلېمېنتلىرى، روھ ئۈسكۈنىسى ئۇسلۇبىدا قوزغىتىش ۋە زەرەتلەش ھەرىكەتلىك تەسۋىرنى چوڭقۇر بىرلەشتۈرۈپ، سېھرىي كۈچكە تولغان قەدىمىي تەپسىلاتلارغا تولغان زاكازلىق سىنبەلگە، تۆت چوڭ شۆيۈەن باش تېما تام قەغىزىنى ئەركىن ئالماشتۇرۇشنى تېخىمۇ قوللايدۇ، يەنە ھەيران قالارلىق كىچىك دىتاللار سىزنىڭ سىناپ بېقىشىڭىزنى كۈتىدۇ!",
+    "zh_CN": "为你呈现情怀满满的哈利·波特专属定制主题，深度融合电影中的原版魔法元素，魂器主题开机及充电动画，充满魔法复古细节的定制图标，更支持自由切换四大学院主题壁纸，还有惊喜定制小部件等您体验！",
+    "fallback": "为你呈现情怀满满的哈利·波特专属定制主题，深度融合电影中的原版魔法元素，魂器主题开机及充电动画，充满魔法复古细节的定制图标，更支持自由切换四大学院主题壁纸，还有惊喜定制小部件等您体验！"
+  },
+  "builtInThumbnails": {
+    "fallback": [
+      "preview_lockscreen_0.jpg"
+    ]
+  },
+  "builtInPreviews": {
+    "fallback": [
+      "preview_lockscreen_0.jpg"
+    ]
+  },
+  "thumbnails": [],
+  "previews": [],
+  "parentResources": [
+    {
+      "localId": "edce9977-f274-4d7d-87ca-2e3187f683d1",
+      "resourceCode": "theme",
+      "extraMeta": {},
+      "metaPath": null,
+      "contentPath": null
+    }
+  ],
+  "subResources": [],
+  "extraMeta": {},
+  "metaPath": null,
+  "contentPath": null,
+  "rightsPath": "/product/etc/precust_theme/theme/.data/rights/theme/564df98c8bb7b1d0eb8c43ee72b1bfdf7bd6712f.mra",
+  "screenRatio": null,
+  "supportHomeSearchBar": false,
+  "packageVersion": null,
+  "packageName": null,
+  "officialIcons": false,
+  "iconsCount": null,
+  "fontWeight": null,
+  "price": -1,
+  "isBackUpVersion": false,
+  "themeType": 0,
+  "miuiAdapterVersion": "3.3"
+}
